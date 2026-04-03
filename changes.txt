@@ -1,0 +1,17 @@
+//fixed the inconsistent navbar across the pages
+//made the 'home' in navbar redirect to index.html
+//added the contents of home.html to index.html
+//updated the footer
+
+
+//to change
+//remove privacy policy from navbar 
+//implement cloudinary (or other alternatives)
+//
+
+
+
+
+//prompt
+i have a notes website and need to upload notes (pdf form ) everyday but netlify has a limit on montly deploys
+how to i make it so that i can deploy notes daily without triggering the deploy limit?

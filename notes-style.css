@@ -1,0 +1,227 @@
+/* Latest Notes on Homepage */
+#latestNotes {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 50px 20px 0;
+  justify-content: space-evenly;
+  gap: 10px;
+  height: fit-content;
+}
+
+.latest-notes-section {
+  width: 100%;
+  background-color: white;
+  margin: 20px 0;
+  padding: 20px;
+}
+
+.state-msg {
+  grid-column: 1/-1;
+  text-align: center;
+  padding: 5rem 2rem;
+  color: #7a6e5f;
+  font-size: 0.85rem;
+  width: 100%;
+}
+
+.note-chapter {
+  font-size: 0.8rem;
+  color: #bbb;
+  margin: 3px 0;
+}
+
+.note-date {
+  font-size: 0.75rem;
+  color: #ddd;
+  margin-top: 5px;
+}
+
+/* CENTERED NOTES LIST FOR SUBJECT PAGES */
+.notes-list {
+  max-width: 70px;
+  display: flex ;
+  flex-direction: column ;
+  width: 90% ;
+  max-width: 600px ;
+  margin: 20px auto 50px ;
+  background: white ;
+  border: 1px solid #e0e0e0 ;
+  border-radius: 8px ;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) ;
+  overflow: hidden ;
+  gap: 0 ;
+}
+
+#notes-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
+
+.note-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e8e8e8;
+  transition: background-color 0.2s ease;
+  gap: 16px;
+}
+
+.note-list-item:last-child {
+  border-bottom: none;
+}
+
+.note-list-item:hover {
+  background-color: #f8f9fa;
+}
+
+.note-title {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+  flex: 1;
+  min-width: 150px;
+}
+
+.note-button {
+  padding: 8px 20px;
+  border: 2px solid #0066cc;
+  color: #0066cc;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.note-button:hover {
+  background-color: #0066cc;
+  color: white;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  #latestNotes {
+    margin: 30px 10px 0;
+    gap: 15px;
+  }
+
+  .notes-list {
+    width: 95% ;
+    max-width: 100% ;
+    margin: 15px auto 30px ;
+  }
+
+  .note-list-item {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+
+  .note-title {
+    font-size: 15px;
+    text-align: center;
+    min-width: 100%;
+  }
+
+  .note-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .notes-list {
+    width: 98% ;
+    max-width: 100% ;
+    margin: 10px auto 20px ;
+  }
+
+  .note-list-item {
+    padding: 10px 12px;
+    flex-direction: column;
+  }
+
+  .note-title {
+    font-size: 14px;
+    text-align: center;
+    min-width: 100%;
+  }
+
+  .note-button {
+    padding: 6px 16px;
+    font-size: 12px;
+    width: 90%;
+  }
+
+  #notes-container {
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+  }
+}
+
+/* ===== NOTES CONTAINER ===== */
+#notes-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  margin-top: 110px;
+  scroll-margin-top: 110px;
+  align-self: center;
+      max-width: 330px;
+
+}
+
+@media (max-width: 1023px) {
+  #notes-container {
+    margin-top: 130px;
+  }
+}
+
+@media (max-width: 767px) {
+  #notes-container {
+    margin-top: 180px;
+    width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 480px) {
+  #notes-container {
+    margin-top: 200px;
+    width: 100%;
+    padding: 0 5px;
+    box-sizing: border-box;
+  }
+}
+
+/* CENTERED NOTES LIST FOR SUBJECT PAGES */
+.notes-list {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 600px;
+  margin: 20px auto 50px;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  gap: 0;
+  max-width: 100px;
+}
+
+/* ... rest of your notes styles ... */

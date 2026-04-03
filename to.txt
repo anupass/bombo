@@ -1,0 +1,150 @@
+      <div class="box" style="border: 0.5px #e0dfdb">
+        <!-- Hidden checkbox for mobile menu -->
+        <input type="checkbox" id="head1-menu-toggle" style="display: none" />
+
+        <div class="nav">
+          <div class="nav-logo border">
+            <div class="logo">
+              <a href="/index.html"
+                ><img src="/GSS.png" width="120px" alt="Globalnotees Logo"
+              /></a>
+            </div>
+          </div>
+
+          <!-- 3-dot button moved here - only for mobile -->
+          <label for="head1-menu-toggle" class="head1-menu-btn">
+            <i class="fas fa-ellipsis-v"></i>
+          </label>
+        </div>
+
+        <!-- Original Desktop Navigation - WITHOUT 3-dot button -->
+        <div class="head1">
+          <a href="/index.html">Home</a>
+          <a href="/about.html">About</a>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/contact.html">Contact</a>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="head1-mobile-nav">
+          <a href="/index.html">Home</a>
+          <a href="/about.html">About</a>
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/contact.html">Contact</a>
+        </div>
+
+        <!-- Overlay to close menu -->
+        <label for="head1-menu-toggle" class="head1-nav-overlay"></label>
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    with:
+      <div class="header" id="header">
+    <div class="box" style="border: 0.5px solid white;">
+        <input type="checkbox" id="mobile-menu-toggle" style="display: none;">
+        
+        <div class="nav">
+            <div class="nav-logo border">
+                <div class="logo">
+                     <a href="/index.html"><img src="/GSS.png" width="120px" alt="Globalnotees Logo"></a>
+                </div>
+            </div>
+            
+            <label for="mobile-menu-toggle" class="mobile-menu-btn">
+                <i class="fas fa-ellipsis-v"></i>
+            </label>
+        </div>
+        
+        <div class="head">
+            <a href="/index.html">Home</a>
+            <div class="dropdown">
+                <a href="#">Class 11 <i class="fa-solid fa-chevron-down fa-sm"></i></a>
+                <div class="dropdown-content">
+                    <a href="/physics.html">Physics</a>
+                    <a href="/chemistry.html">Chemistry</a>
+                    <a href="/math.html">Mathematics</a>
+                    <a href="/nepali.html">नेपाली</a>
+                    <a href="/english.html">English</a>
+                    <a href="/computer.html">Computer</a>
+                    <a href="/zoology.html">Zoology</a>
+                    <a href="/botany.html">Botany</a>
+                    <a href="#">Question Paper</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="#">Class 12 <i class="fa-solid fa-chevron-down fa-sm"></i></a>
+                <div class="dropdown-content">
+                    <a href="/physics12.html">Physics</a>
+                    <a href="/chemistry12.html">Chemistry</a>
+                    <a href="/math12.html">Mathematics</a>
+                    <a href="/nepali12.html">नेपाली</a>
+                    <a href="/english12.html">English</a>
+                    <a href="/computer12.html">Computer</a>
+                    <a href="/zoology12.html">Zoology</a>
+                    <a href="/botany12.html">Botany</a>
+                    <a href="#">Question Paper</a>
+                </div>
+            </div>
+
+            <a href="/about.html">About</a>
+            <a href="/privacy.html">Privacy Policy</a>
+            <a href="/contact.html">Contact</a>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav">
+            <a href="/index.html">Home</a>
+            
+            <div class="mobile-dropdown">
+            <div class="mobile-dropdown-btn" onclick="toggleMobileDropdown(this.parentElement);">
+                Class 11 <i class="fa-solid fa-chevron-down fa-sm"></i>
+            </div>
+            <div class="mobile-dropdown-content">
+                <a href="/physics.html">Physics</a>
+                <a href="/chemistry.html">Chemistry</a>
+                <a href="/math.html">Mathematics</a>
+                <a href="/nepali.html">नेपाली</a>
+                <a href="/english.html">English</a>
+                <a href="/computer.html">Computer</a>
+                <a href="/zoology.html">Zoology</a>
+                <a href="/botany.html">Botany</a>
+            </div>
+            </div>
+
+            <div class="mobile-dropdown">
+                <div class="mobile-dropdown-btn" onclick="toggleMobileDropdown(this.parentElement);">
+                    Class 12 <i class="fa-solid fa-chevron-down fa-sm"></i>
+                </div>
+                <div class="mobile-dropdown-content">
+                    <a href="/physics12.html">Physics</a>
+                    <a href="/chemistry12.html">Chemistry</a>
+                    <a href="/math12.html">Mathematics</a>
+                    <a href="/nepali12.html">नेपाली</a>
+                    <a href="/english12.html">English</a>
+                    <a href="/computer12.html">Computer</a>
+                    <a href="/zoology12.html">Zoology</a>
+                    <a href="/botany12.html">Botany</a>
+                </div>
+                </div>
+
+            <a href="/about.html">About</a>
+            <a href="/privacy.html">Privacy Policy</a>
+            <a href="/contact.html">Contact</a>
+        </div>
+
+        <label for="mobile-menu-toggle" class="mobile-nav-overlay"></label>
+    </div>
+</div>
+   
