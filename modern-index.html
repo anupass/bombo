@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="GSSNotes – Free Class 11 &amp; 12 Science notes for Physics, Chemistry, Biology, Mathematics, Computer Science. NEB exam preparation."
+    />
+    <meta
+      name="keywords"
+      content="gssnotes, notes for students, mathematics notes, physics notes, chemistry notes, free notes"
+    />
+    <title>GSS Notes – Free NEB Science Notes</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Modern stylesheet -->
+    <link rel="stylesheet" href="modern-style.css" />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+
+  <body>
+    <!-- ═══════════════════════════════════════════════════════
+         HEADER
+    ══════════════════════════════════════════════════════════ -->
+    <header class="m-header" id="m-header">
+      <div class="m-nav-inner">
+        <!-- Logo -->
+        <a href="/modern-index.html" class="m-logo">
+          <img src="/GSS.png" alt="GSS Notes Logo" />
+          GSS Notes
+        </a>
+
+        <!-- Desktop nav -->
+        <ul class="m-nav-links">
+          <li><a href="/modern-index.html" class="active">Home</a></li>
+
+          <!-- Class 11 dropdown -->
+          <li>
+            <button class="m-dropdown-trigger" aria-haspopup="true">
+              Class 11 <i class="fa-solid fa-chevron-down fa-xs"></i>
+            </button>
+            <div class="m-dropdown" role="menu">
+              <a href="/modern-math.html?class=11&subject=physics" role="menuitem">
+                <span class="subject-icon">⚛️</span> Physics
+              </a>
+              <a href="/modern-math.html?class=11&subject=chemistry" role="menuitem">
+                <span class="subject-icon">🧪</span> Chemistry
+              </a>
+              <a href="/modern-math.html?class=11&subject=mathematics" role="menuitem">
+                <span class="subject-icon">📐</span> Mathematics
+              </a>
+              <a href="/modern-math.html?class=11&subject=nepali" role="menuitem">
+                <span class="subject-icon">📖</span> नेपाली
+              </a>
+              <a href="/modern-math.html?class=11&subject=english" role="menuitem">
+                <span class="subject-icon">📝</span> English
+              </a>
+              <a href="/modern-math.html?class=11&subject=computer" role="menuitem">
+                <span class="subject-icon">💻</span> Computer
+              </a>
+              <a href="/modern-math.html?class=11&subject=zoology" role="menuitem">
+                <span class="subject-icon">🦎</span> Zoology
+              </a>
+              <a href="/modern-math.html?class=11&subject=botany" role="menuitem">
+                <span class="subject-icon">🌿</span> Botany
+              </a>
+            </div>
+          </li>
+
+          <!-- Class 12 dropdown -->
+          <li>
+            <button class="m-dropdown-trigger" aria-haspopup="true">
+              Class 12 <i class="fa-solid fa-chevron-down fa-xs"></i>
+            </button>
+            <div class="m-dropdown" role="menu">
+              <a href="/modern-math.html?class=12&subject=physics" role="menuitem">
+                <span class="subject-icon">⚛️</span> Physics
+              </a>
+              <a href="/modern-math.html?class=12&subject=chemistry" role="menuitem">
+                <span class="subject-icon">🧪</span> Chemistry
+              </a>
+              <a href="/modern-math.html?class=12&subject=mathematics" role="menuitem">
+                <span class="subject-icon">📐</span> Mathematics
+              </a>
+              <a href="/modern-math.html?class=12&subject=nepali" role="menuitem">
+                <span class="subject-icon">📖</span> नेपाली
+              </a>
+              <a href="/modern-math.html?class=12&subject=english" role="menuitem">
+                <span class="subject-icon">📝</span> English
+              </a>
+              <a href="/modern-math.html?class=12&subject=computer" role="menuitem">
+                <span class="subject-icon">💻</span> Computer
+              </a>
+              <a href="/modern-math.html?class=12&subject=zoology" role="menuitem">
+                <span class="subject-icon">🦎</span> Zoology
+              </a>
+              <a href="/modern-math.html?class=12&subject=botany" role="menuitem">
+                <span class="subject-icon">🌿</span> Botany
+              </a>
+            </div>
+          </li>
+
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Right actions -->
+        <div class="m-nav-actions">
+          <button class="m-theme-btn" id="m-theme-toggle" aria-label="Toggle theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <!-- Hamburger -->
+          <button class="m-menu-btn" id="m-menu-btn" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile nav panel -->
+    <nav class="m-mobile-nav" id="m-mobile-nav" aria-label="Mobile navigation">
+      <a href="/modern-index.html"><i class="fa-solid fa-house fa-sm"></i> Home</a>
+
+      <!-- Class 11 -->
+      <button class="m-mobile-nav-section-btn" onclick="toggleMobileSubMenu(this)">
+        <i class="fa-solid fa-graduation-cap fa-sm"></i> Class 11
+        <i class="fa-solid fa-chevron-down fa-xs" style="margin-left:auto"></i>
+      </button>
+      <div class="m-mobile-submenu">
+        <a href="/modern-math.html?class=11&subject=physics">⚛️ Physics</a>
+        <a href="/modern-math.html?class=11&subject=chemistry">🧪 Chemistry</a>
+        <a href="/modern-math.html?class=11&subject=mathematics">📐 Mathematics</a>
+        <a href="/modern-math.html?class=11&subject=nepali">📖 नेपाली</a>
+        <a href="/modern-math.html?class=11&subject=english">📝 English</a>
+        <a href="/modern-math.html?class=11&subject=computer">💻 Computer</a>
+        <a href="/modern-math.html?class=11&subject=zoology">🦎 Zoology</a>
+        <a href="/modern-math.html?class=11&subject=botany">🌿 Botany</a>
+      </div>
+
+      <!-- Class 12 -->
+      <button class="m-mobile-nav-section-btn" onclick="toggleMobileSubMenu(this)">
+        <i class="fa-solid fa-graduation-cap fa-sm"></i> Class 12
+        <i class="fa-solid fa-chevron-down fa-xs" style="margin-left:auto"></i>
+      </button>
+      <div class="m-mobile-submenu">
+        <a href="/modern-math.html?class=12&subject=physics">⚛️ Physics</a>
+        <a href="/modern-math.html?class=12&subject=chemistry">🧪 Chemistry</a>
+        <a href="/modern-math.html?class=12&subject=mathematics">📐 Mathematics</a>
+        <a href="/modern-math.html?class=12&subject=nepali">📖 नेपाली</a>
+        <a href="/modern-math.html?class=12&subject=english">📝 English</a>
+        <a href="/modern-math.html?class=12&subject=computer">💻 Computer</a>
+        <a href="/modern-math.html?class=12&subject=zoology">🦎 Zoology</a>
+        <a href="/modern-math.html?class=12&subject=botany">🌿 Botany</a>
+      </div>
+
+      <a href="/about.html"><i class="fa-solid fa-circle-info fa-sm"></i> About</a>
+      <a href="/contact.html"><i class="fa-solid fa-envelope fa-sm"></i> Contact</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════
+         HERO
+    ══════════════════════════════════════════════════════════ -->
+    <section class="m-hero">
+      <div class="m-hero-orb m-hero-orb-1"></div>
+      <div class="m-hero-orb m-hero-orb-2"></div>
+      <div class="m-hero-orb m-hero-orb-3"></div>
+
+      <div class="m-hero-inner">
+        <div class="m-hero-badge">Free NEB Study Resources</div>
+        <h1>
+          Master Class 11 &amp; 12<br />
+          <span>Science Notes</span>
+        </h1>
+        <p>
+          High-quality, curriculum-aligned notes for Physics, Chemistry,
+          Mathematics, Biology, and more — all in one place, completely free.
+        </p>
+
+        <div class="m-hero-actions">
+          <a href="#subjects" class="btn btn-primary">
+            <i class="fa-solid fa-book-open fa-sm"></i> Browse Subjects
+          </a>
+          <a href="#latest" class="btn btn-outline">
+            <i class="fa-solid fa-clock-rotate-left fa-sm"></i> Latest Notes
+          </a>
+        </div>
+
+        <div class="m-hero-stats">
+          <div class="m-hero-stat">
+            <strong>8+</strong>
+            <span>Subjects</span>
+          </div>
+          <div class="m-hero-stat">
+            <strong>2</strong>
+            <span>Classes</span>
+          </div>
+          <div class="m-hero-stat">
+            <strong>100%</strong>
+            <span>Free</span>
+          </div>
+          <div class="m-hero-stat">
+            <strong>NEB</strong>
+            <span>Curriculum</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         SUBJECTS SECTION
+    ══════════════════════════════════════════════════════════ -->
+    <section class="m-section" id="subjects">
+      <div class="m-section-inner">
+        <div class="m-section-header m-reveal">
+          <span class="m-section-eyebrow">Study by Subject</span>
+          <h2>Choose Your Subject</h2>
+          <p>
+            Browse all subjects available for Class 11 and Class 12. Click a
+            subject to see all available notes.
+          </p>
+        </div>
+
+        <!-- Class tabs -->
+        <div class="m-class-tabs">
+          <button class="m-class-tab active" data-class="11" onclick="switchClass(11)">
+            Class 11
+          </button>
+          <button class="m-class-tab" data-class="12" onclick="switchClass(12)">
+            Class 12
+          </button>
+        </div>
+
+        <!-- Class 11 subjects -->
+        <div class="m-subjects-pane" data-class="11">
+          <div class="m-subjects-grid">
+            <a href="/modern-math.html?class=11&subject=physics" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">⚛️</span>
+              <span class="m-subject-label">Physics</span>
+              <span class="m-subject-class-badge">Class 11</span>
+            </a>
+            <a href="/modern-math.html?class=11&subject=chemistry" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">🧪</span>
+              <span class="m-subject-label">Chemistry</span>
+              <span class="m-subject-class-badge">Class 11</span>
+            </a>
+            <a href="/modern-math.html?class=11&subject=mathematics" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">📐</span>
+              <span class="m-subject-label">Mathematics</span>
+              <span class="m-subject-class-badge">Class 11</span>
+            </a>
+            <a href="/modern-math.html?class=11&subject=nepali" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">📖</span>
+              <span class="m-subject-label">नेपाली</span>
+              <span class="m-subject-class-badge">Class 11</span>
+            </a>
+            <a href="/modern-math.html?class=11&subject=english" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">📝</span>
+              <span class="m-subject-label">English</span>
+              <span class="m-subject-class-badge">Class 11</span>
+            </a>
+            <a href="/modern-math.html?class=11&subject=computer" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">💻</span>
+              <span class="m-subject-label">Computer</span>
+              <span class="m-subject-class-badge">Class 11</span>
+            </a>
+            <a href="/modern-math.html?class=11&subject=zoology" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">🦎</span>
+              <span class="m-subject-label">Zoology</span>
+              <span class="m-subject-class-badge">Class 11</span>
+            </a>
+            <a href="/modern-math.html?class=11&subject=botany" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">🌿</span>
+              <span class="m-subject-label">Botany</span>
+              <span class="m-subject-class-badge">Class 11</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Class 12 subjects (hidden by default) -->
+        <div class="m-subjects-pane" data-class="12" style="display:none">
+          <div class="m-subjects-grid">
+            <a href="/modern-math.html?class=12&subject=physics" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">⚛️</span>
+              <span class="m-subject-label">Physics</span>
+              <span class="m-subject-class-badge">Class 12</span>
+            </a>
+            <a href="/modern-math.html?class=12&subject=chemistry" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">🧪</span>
+              <span class="m-subject-label">Chemistry</span>
+              <span class="m-subject-class-badge">Class 12</span>
+            </a>
+            <a href="/modern-math.html?class=12&subject=mathematics" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">📐</span>
+              <span class="m-subject-label">Mathematics</span>
+              <span class="m-subject-class-badge">Class 12</span>
+            </a>
+            <a href="/modern-math.html?class=12&subject=nepali" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">📖</span>
+              <span class="m-subject-label">नेपाली</span>
+              <span class="m-subject-class-badge">Class 12</span>
+            </a>
+            <a href="/modern-math.html?class=12&subject=english" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">📝</span>
+              <span class="m-subject-label">English</span>
+              <span class="m-subject-class-badge">Class 12</span>
+            </a>
+            <a href="/modern-math.html?class=12&subject=computer" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">💻</span>
+              <span class="m-subject-label">Computer</span>
+              <span class="m-subject-class-badge">Class 12</span>
+            </a>
+            <a href="/modern-math.html?class=12&subject=zoology" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">🦎</span>
+              <span class="m-subject-label">Zoology</span>
+              <span class="m-subject-class-badge">Class 12</span>
+            </a>
+            <a href="/modern-math.html?class=12&subject=botany" class="m-subject-card m-reveal">
+              <span class="m-subject-icon">🌿</span>
+              <span class="m-subject-label">Botany</span>
+              <span class="m-subject-class-badge">Class 12</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         LATEST NOTES SECTION
+    ══════════════════════════════════════════════════════════ -->
+    <section class="m-section" id="latest" style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="m-section-inner">
+        <div class="m-section-header m-reveal">
+          <span class="m-section-eyebrow">Recently Added</span>
+          <h2>Latest Notes</h2>
+          <p>The most recently uploaded study materials across all subjects.</p>
+        </div>
+
+        <!-- Notes cards injected here by modern-manager.js -->
+        <div id="m-latest-notes">
+          <!-- Loading skeleton -->
+          <div class="m-loading-dots">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         CONTACT SECTION (lightweight on homepage)
+    ══════════════════════════════════════════════════════════ -->
+    <section class="m-section" id="contact">
+      <div class="m-section-inner">
+        <div class="m-section-header m-reveal">
+          <span class="m-section-eyebrow">Get In Touch</span>
+          <h2>Contact Us</h2>
+          <p>Have a question or want to contribute notes? Reach out to us.</p>
+        </div>
+
+        <div class="m-contact-grid">
+          <!-- Contact info cards -->
+          <div class="m-contact-info">
+            <div class="m-contact-card m-reveal">
+              <div class="m-contact-card-icon">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+              <div class="m-contact-card-body">
+                <h4>Message</h4>
+                <p>If you have any queries, DM us on Instagram.</p>
+                <a
+                  href="https://www.instagram.com/gss_notes07/?hl=en"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >@gss_notes07</a>
+              </div>
+            </div>
+
+            <div class="m-contact-card m-reveal">
+              <div class="m-contact-card-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="m-contact-card-body">
+                <h4>Email</h4>
+                <p>We are happy to hear from you.</p>
+                <a href="mailto:yognarayanbaduwal29@gmail.com">yognarayanbaduwal29@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="m-contact-card m-reveal">
+              <div class="m-contact-card-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="m-contact-card-body">
+                <h4>Phone</h4>
+                <p>Call us during office hours.</p>
+                <a href="tel:+9779812345678">+977 9812345678</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact form -->
+          <div class="m-contact-form m-reveal">
+            <form
+              action="https://formsubmit.co/c4d04379ddfa6ea90d87ee140d9cf30c"
+              method="POST"
+            >
+              <div class="m-form-group">
+                <label for="contact-name">Full Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                />
+              </div>
+              <div class="m-form-group">
+                <label for="contact-email">Email Address</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="username@gmail.com"
+                  required
+                />
+              </div>
+              <div class="m-form-group">
+                <label for="contact-msg">Your Message</label>
+                <textarea
+                  id="contact-msg"
+                  name="message"
+                  placeholder="Write your message here…"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="m-form-submit">
+                <i class="fa-solid fa-paper-plane fa-sm"></i>
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         FOOTER
+    ══════════════════════════════════════════════════════════ -->
+    <footer class="m-footer">
+      <div class="m-footer-grid">
+        <!-- Brand -->
+        <div class="m-footer-brand">
+          <a href="/modern-index.html" class="m-logo">
+            <img src="/GSS.png" alt="GSS Notes Logo" />
+            GSS Notes
+          </a>
+          <p>
+            A trusted learning platform providing educational resources for
+            Class 11 &amp; 12 students in Nepal, following the NEB curriculum.
+          </p>
+        </div>
+
+        <!-- Quick links -->
+        <div class="m-footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/modern-index.html">Home</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/privacy.html">Privacy Policy</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Class 11 -->
+        <div class="m-footer-col">
+          <h4>Class 11</h4>
+          <ul>
+            <li><a href="/modern-math.html?class=11&subject=physics">Physics</a></li>
+            <li><a href="/modern-math.html?class=11&subject=chemistry">Chemistry</a></li>
+            <li><a href="/modern-math.html?class=11&subject=mathematics">Mathematics</a></li>
+            <li><a href="/modern-math.html?class=11&subject=nepali">नेपाली</a></li>
+            <li><a href="/modern-math.html?class=11&subject=computer">Computer</a></li>
+          </ul>
+        </div>
+
+        <!-- Social / Class 12 -->
+        <div class="m-footer-col">
+          <h4>Class 12</h4>
+          <ul>
+            <li><a href="/modern-math.html?class=12&subject=physics">Physics</a></li>
+            <li><a href="/modern-math.html?class=12&subject=chemistry">Chemistry</a></li>
+            <li><a href="/modern-math.html?class=12&subject=mathematics">Mathematics</a></li>
+            <li><a href="/modern-math.html?class=12&subject=nepali">नेपाली</a></li>
+            <li><a href="/modern-math.html?class=12&subject=computer">Computer</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Social row -->
+      <div style="max-width:1280px;margin:0 auto;padding:0 24px 20px;display:flex;gap:12px;">
+        <a
+          href="https://www.instagram.com/gss_notes07/?hl=en"
+          class="m-social-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+        ><i class="fab fa-instagram"></i></a>
+        <a href="#" class="m-social-link" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" class="m-social-link" aria-label="Twitter / X">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="m-footer-bar" style="max-width:1280px;margin:0 auto;padding:18px 24px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:.8rem;color:rgba(255,255,255,.4);">
+        <span>© 2025–2026 GSS Notes. All rights reserved.</span>
+        <a href="/privacy.html">Privacy Policy</a>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="modern-manager.js" defer></script>
+  </body>
+</html>
