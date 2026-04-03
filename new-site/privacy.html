@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Privacy Policy – GSS Notes. Learn how we collect, use, and protect your information." />
+    <meta name="keywords" content="gssnotes, notes for students, NEB, Class 11, Class 12, Nepal" />
+    <title>Privacy Policy | GSS Notes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="modern-style.css" />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="m-header" id="m-header">
+      <div class="m-nav-inner">
+        <a href="/index.html" class="m-logo">
+          <img src="/GSS.png" alt="GSS Notes Logo" />
+          GSS Notes
+        </a>
+        <ul class="m-nav-links">
+          <li><a href="/index.html">Home</a></li>
+          <li>
+            <button class="m-dropdown-trigger" aria-haspopup="true">
+              Class 11 <i class="fa-solid fa-chevron-down fa-xs"></i>
+            </button>
+            <div class="m-dropdown" role="menu">
+              <a href="/physics.html" role="menuitem"><span class="subject-icon">⚛️</span> Physics</a>
+              <a href="/chemistry.html" role="menuitem"><span class="subject-icon">🧪</span> Chemistry</a>
+              <a href="/math.html" role="menuitem"><span class="subject-icon">📐</span> Mathematics</a>
+              <a href="/nepali.html" role="menuitem"><span class="subject-icon">📖</span> नेपाली</a>
+              <a href="/english.html" role="menuitem"><span class="subject-icon">📝</span> English</a>
+              <a href="/computer.html" role="menuitem"><span class="subject-icon">💻</span> Computer</a>
+              <a href="/zoology.html" role="menuitem"><span class="subject-icon">🦎</span> Zoology</a>
+              <a href="/botany.html" role="menuitem"><span class="subject-icon">🌿</span> Botany</a>
+            </div>
+          </li>
+          <li>
+            <button class="m-dropdown-trigger" aria-haspopup="true">
+              Class 12 <i class="fa-solid fa-chevron-down fa-xs"></i>
+            </button>
+            <div class="m-dropdown" role="menu">
+              <a href="/physics12.html" role="menuitem"><span class="subject-icon">⚛️</span> Physics</a>
+              <a href="/chemistry12.html" role="menuitem"><span class="subject-icon">🧪</span> Chemistry</a>
+              <a href="/math12.html" role="menuitem"><span class="subject-icon">📐</span> Mathematics</a>
+              <a href="/nepali12.html" role="menuitem"><span class="subject-icon">📖</span> नेपाली</a>
+              <a href="/english12.html" role="menuitem"><span class="subject-icon">📝</span> English</a>
+              <a href="/computer12.html" role="menuitem"><span class="subject-icon">💻</span> Computer</a>
+              <a href="/zoology12.html" role="menuitem"><span class="subject-icon">🦎</span> Zoology</a>
+              <a href="/botany12.html" role="menuitem"><span class="subject-icon">🌿</span> Botany</a>
+            </div>
+          </li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+        <div class="m-nav-actions">
+          <button class="m-theme-btn" id="m-theme-toggle" aria-label="Toggle theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button class="m-menu-btn" id="m-menu-btn" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile nav -->
+    <nav class="m-mobile-nav" id="m-mobile-nav" aria-label="Mobile navigation">
+      <a href="/index.html"><i class="fa-solid fa-house fa-sm"></i> Home</a>
+      <button class="m-mobile-nav-section-btn" onclick="toggleMobileSubMenu(this)">
+        <i class="fa-solid fa-graduation-cap fa-sm"></i> Class 11
+        <i class="fa-solid fa-chevron-down fa-xs" style="margin-left:auto"></i>
+      </button>
+      <div class="m-mobile-submenu">
+        <a href="/physics.html">⚛️ Physics</a>
+        <a href="/chemistry.html">🧪 Chemistry</a>
+        <a href="/math.html">📐 Mathematics</a>
+        <a href="/nepali.html">📖 नेपाली</a>
+        <a href="/english.html">📝 English</a>
+        <a href="/computer.html">💻 Computer</a>
+        <a href="/zoology.html">🦎 Zoology</a>
+        <a href="/botany.html">🌿 Botany</a>
+      </div>
+      <button class="m-mobile-nav-section-btn" onclick="toggleMobileSubMenu(this)">
+        <i class="fa-solid fa-graduation-cap fa-sm"></i> Class 12
+        <i class="fa-solid fa-chevron-down fa-xs" style="margin-left:auto"></i>
+      </button>
+      <div class="m-mobile-submenu">
+        <a href="/physics12.html">⚛️ Physics</a>
+        <a href="/chemistry12.html">🧪 Chemistry</a>
+        <a href="/math12.html">📐 Mathematics</a>
+        <a href="/nepali12.html">📖 नेपाली</a>
+        <a href="/english12.html">📝 English</a>
+        <a href="/computer12.html">💻 Computer</a>
+        <a href="/zoology12.html">🦎 Zoology</a>
+        <a href="/botany12.html">🌿 Botany</a>
+      </div>
+      <a href="/about.html"><i class="fa-solid fa-circle-info fa-sm"></i> About</a>
+      <a href="/contact.html"><i class="fa-solid fa-envelope fa-sm"></i> Contact</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="m-subject-page-hero">
+      <div class="m-hero-orb m-hero-orb-1" style="opacity:.4"></div>
+      <div class="m-subject-page-hero-inner">
+        <div class="m-subject-page-hero-icon">🔒</div>
+        <div class="m-subject-page-hero-text">
+          <h1>Privacy Policy</h1>
+          <p>How we collect, use, and protect your information.</p>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <div style="max-width:800px;margin:0 auto;padding:48px 24px;">
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:20px;padding:40px;box-shadow:var(--shadow-sm);">
+
+          <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px;">
+            At GSS Notes, accessible from <a href="https://gssnotes.netlify.app/" style="color:var(--accent);">https://gssnotes.netlify.app/</a>,
+            one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of
+            information that is collected and recorded by GSS Notes and how we use it. If you have additional questions,
+            do not hesitate to <a href="/contact.html" style="color:var(--accent);">contact us</a>.
+          </p>
+
+          <h3 style="font-size:1.1rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Consent</h3>
+          <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px;">
+            By using our website, you hereby consent to our Privacy Policy and agree to its terms.
+          </p>
+
+          <h3 style="font-size:1.1rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Information We Collect</h3>
+          <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px;">
+            If you contact us directly, we may receive additional information about you such as your name,
+            email address, phone number, and the contents of the message and/or attachments you may send us.
+          </p>
+
+          <h3 style="font-size:1.1rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">How We Use Your Information</h3>
+          <ul style="color:var(--text-secondary);line-height:2;padding-left:24px;margin-bottom:24px;">
+            <li>Provide, operate, and maintain our website</li>
+            <li>Improve, personalize, and expand our website</li>
+            <li>Understand and analyze how you use our website</li>
+            <li>Communicate with you for customer service and updates</li>
+            <li>Find and prevent fraud</li>
+          </ul>
+
+          <h3 style="font-size:1.1rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Log Files</h3>
+          <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px;">
+            GSS Notes follows a standard procedure of using log files. The information collected includes internet
+            protocol (IP) addresses, browser type, ISP, date and time stamp, and referring/exit pages.
+            These are not linked to any personally identifiable information.
+          </p>
+
+          <h3 style="font-size:1.1rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Cookies</h3>
+          <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px;">
+            Like any other website, GSS Notes uses cookies to store information including visitors' preferences
+            and the pages the visitor accessed. You may choose to disable cookies through your individual browser options.
+          </p>
+
+          <h3 style="font-size:1.1rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Third Party Privacy Policies</h3>
+          <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px;">
+            GSS Notes's Privacy Policy does not apply to other advertisers or websites. We advise you to consult
+            the respective Privacy Policies of third-party services for more detailed information.
+          </p>
+
+          <h3 style="font-size:1.1rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Children's Information</h3>
+          <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px;">
+            GSS Notes does not knowingly collect any Personal Identifiable Information from children under
+            the age of 13. If you believe your child provided this kind of information on our website,
+            please <a href="/contact.html" style="color:var(--accent);">contact us</a> immediately.
+          </p>
+
+          <p style="color:var(--text-muted);font-size:.85rem;margin-top:32px;padding-top:24px;border-top:1px solid var(--border);">
+            Last updated: 2025.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="m-footer">
+      <div class="m-footer-grid">
+        <div class="m-footer-brand">
+          <a href="/index.html" class="m-logo">
+            <img src="/GSS.png" alt="GSS Notes Logo" />
+            GSS Notes
+          </a>
+          <p>A trusted learning platform providing educational resources for Class 11 &amp; 12 students in Nepal, following the NEB curriculum.</p>
+        </div>
+        <div class="m-footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/privacy.html">Privacy Policy</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="m-footer-col">
+          <h4>Class 11</h4>
+          <ul>
+            <li><a href="/physics.html">Physics</a></li>
+            <li><a href="/chemistry.html">Chemistry</a></li>
+            <li><a href="/math.html">Mathematics</a></li>
+            <li><a href="/nepali.html">नेपाली</a></li>
+            <li><a href="/computer.html">Computer</a></li>
+          </ul>
+        </div>
+        <div class="m-footer-col">
+          <h4>Class 12</h4>
+          <ul>
+            <li><a href="/physics12.html">Physics</a></li>
+            <li><a href="/chemistry12.html">Chemistry</a></li>
+            <li><a href="/math12.html">Mathematics</a></li>
+            <li><a href="/nepali12.html">नेपाली</a></li>
+            <li><a href="/computer12.html">Computer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div style="max-width:1280px;margin:0 auto;padding:0 24px 20px;display:flex;gap:12px;">
+        <a href="https://www.instagram.com/gss_notes07/?hl=en" class="m-social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="m-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="m-social-link" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+      <div style="max-width:1280px;margin:0 auto;padding:18px 24px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:.8rem;color:rgba(255,255,255,.4);">
+        <span>© 2025–2026 GSS Notes. All rights reserved.</span>
+        <a href="/privacy.html">Privacy Policy</a>
+      </div>
+    </footer>
+    <script src="modern-manager.js" defer></script>
+  </body>
+</html>

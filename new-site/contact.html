@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact GSS Notes – reach out for queries, feedback, or to contribute notes." />
+    <meta name="keywords" content="gssnotes, notes for students, NEB, Class 11, Class 12, Nepal" />
+    <title>Contact Us | GSS Notes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="modern-style.css" />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="m-header" id="m-header">
+      <div class="m-nav-inner">
+        <a href="/index.html" class="m-logo">
+          <img src="/GSS.png" alt="GSS Notes Logo" />
+          GSS Notes
+        </a>
+        <ul class="m-nav-links">
+          <li><a href="/index.html">Home</a></li>
+          <li>
+            <button class="m-dropdown-trigger" aria-haspopup="true">
+              Class 11 <i class="fa-solid fa-chevron-down fa-xs"></i>
+            </button>
+            <div class="m-dropdown" role="menu">
+              <a href="/physics.html" role="menuitem"><span class="subject-icon">⚛️</span> Physics</a>
+              <a href="/chemistry.html" role="menuitem"><span class="subject-icon">🧪</span> Chemistry</a>
+              <a href="/math.html" role="menuitem"><span class="subject-icon">📐</span> Mathematics</a>
+              <a href="/nepali.html" role="menuitem"><span class="subject-icon">📖</span> नेपाली</a>
+              <a href="/english.html" role="menuitem"><span class="subject-icon">📝</span> English</a>
+              <a href="/computer.html" role="menuitem"><span class="subject-icon">💻</span> Computer</a>
+              <a href="/zoology.html" role="menuitem"><span class="subject-icon">🦎</span> Zoology</a>
+              <a href="/botany.html" role="menuitem"><span class="subject-icon">🌿</span> Botany</a>
+            </div>
+          </li>
+          <li>
+            <button class="m-dropdown-trigger" aria-haspopup="true">
+              Class 12 <i class="fa-solid fa-chevron-down fa-xs"></i>
+            </button>
+            <div class="m-dropdown" role="menu">
+              <a href="/physics12.html" role="menuitem"><span class="subject-icon">⚛️</span> Physics</a>
+              <a href="/chemistry12.html" role="menuitem"><span class="subject-icon">🧪</span> Chemistry</a>
+              <a href="/math12.html" role="menuitem"><span class="subject-icon">📐</span> Mathematics</a>
+              <a href="/nepali12.html" role="menuitem"><span class="subject-icon">📖</span> नेपाली</a>
+              <a href="/english12.html" role="menuitem"><span class="subject-icon">📝</span> English</a>
+              <a href="/computer12.html" role="menuitem"><span class="subject-icon">💻</span> Computer</a>
+              <a href="/zoology12.html" role="menuitem"><span class="subject-icon">🦎</span> Zoology</a>
+              <a href="/botany12.html" role="menuitem"><span class="subject-icon">🌿</span> Botany</a>
+            </div>
+          </li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="m-nav-actions">
+          <button class="m-theme-btn" id="m-theme-toggle" aria-label="Toggle theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button class="m-menu-btn" id="m-menu-btn" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile nav -->
+    <nav class="m-mobile-nav" id="m-mobile-nav" aria-label="Mobile navigation">
+      <a href="/index.html"><i class="fa-solid fa-house fa-sm"></i> Home</a>
+      <button class="m-mobile-nav-section-btn" onclick="toggleMobileSubMenu(this)">
+        <i class="fa-solid fa-graduation-cap fa-sm"></i> Class 11
+        <i class="fa-solid fa-chevron-down fa-xs" style="margin-left:auto"></i>
+      </button>
+      <div class="m-mobile-submenu">
+        <a href="/physics.html">⚛️ Physics</a>
+        <a href="/chemistry.html">🧪 Chemistry</a>
+        <a href="/math.html">📐 Mathematics</a>
+        <a href="/nepali.html">📖 नेपाली</a>
+        <a href="/english.html">📝 English</a>
+        <a href="/computer.html">💻 Computer</a>
+        <a href="/zoology.html">🦎 Zoology</a>
+        <a href="/botany.html">🌿 Botany</a>
+      </div>
+      <button class="m-mobile-nav-section-btn" onclick="toggleMobileSubMenu(this)">
+        <i class="fa-solid fa-graduation-cap fa-sm"></i> Class 12
+        <i class="fa-solid fa-chevron-down fa-xs" style="margin-left:auto"></i>
+      </button>
+      <div class="m-mobile-submenu">
+        <a href="/physics12.html">⚛️ Physics</a>
+        <a href="/chemistry12.html">🧪 Chemistry</a>
+        <a href="/math12.html">📐 Mathematics</a>
+        <a href="/nepali12.html">📖 नेपाली</a>
+        <a href="/english12.html">📝 English</a>
+        <a href="/computer12.html">💻 Computer</a>
+        <a href="/zoology12.html">🦎 Zoology</a>
+        <a href="/botany12.html">🌿 Botany</a>
+      </div>
+      <a href="/about.html"><i class="fa-solid fa-circle-info fa-sm"></i> About</a>
+      <a href="/contact.html"><i class="fa-solid fa-envelope fa-sm"></i> Contact</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="m-subject-page-hero">
+      <div class="m-hero-orb m-hero-orb-1" style="opacity:.4"></div>
+      <div class="m-subject-page-hero-inner">
+        <div class="m-subject-page-hero-icon">✉️</div>
+        <div class="m-subject-page-hero-text">
+          <h1>Contact Us</h1>
+          <p>Questions, feedback, or want to contribute? We'd love to hear from you.</p>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <div style="max-width:960px;margin:0 auto;padding:48px 24px;">
+        <div class="m-contact-grid">
+          <div class="m-contact-info">
+            <div class="m-contact-card m-reveal">
+              <div class="m-contact-card-icon"><i class="fa-brands fa-instagram"></i></div>
+              <div class="m-contact-card-body">
+                <h4>Instagram</h4>
+                <p>DM us for any queries or note requests.</p>
+                <a href="https://www.instagram.com/gss_notes07/?hl=en" target="_blank" rel="noopener noreferrer">@gss_notes07</a>
+              </div>
+            </div>
+            <div class="m-contact-card m-reveal">
+              <div class="m-contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="m-contact-card-body">
+                <h4>Email</h4>
+                <p>We are happy to hear from you.</p>
+                <a href="mailto:yognarayanbaduwal29@gmail.com">yognarayanbaduwal29@gmail.com</a>
+              </div>
+            </div>
+            <div class="m-contact-card m-reveal">
+              <div class="m-contact-card-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="m-contact-card-body">
+                <h4>Phone</h4>
+                <p>Call us during office hours.</p>
+                <a href="tel:+9779812345678">+977 9812345678</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="m-contact-form m-reveal">
+            <form action="https://formsubmit.co/c4d04379ddfa6ea90d87ee140d9cf30c" method="POST">
+              <div class="m-form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="Your Name" required />
+              </div>
+              <div class="m-form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" name="email" placeholder="username@gmail.com" required />
+              </div>
+              <div class="m-form-group">
+                <label for="contact-msg">Your Message</label>
+                <textarea id="contact-msg" name="message" placeholder="Write your message here…" required></textarea>
+              </div>
+              <button type="submit" class="m-form-submit">
+                <i class="fa-solid fa-paper-plane fa-sm"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="m-footer">
+      <div class="m-footer-grid">
+        <div class="m-footer-brand">
+          <a href="/index.html" class="m-logo">
+            <img src="/GSS.png" alt="GSS Notes Logo" />
+            GSS Notes
+          </a>
+          <p>A trusted learning platform providing educational resources for Class 11 &amp; 12 students in Nepal, following the NEB curriculum.</p>
+        </div>
+        <div class="m-footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/privacy.html">Privacy Policy</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="m-footer-col">
+          <h4>Class 11</h4>
+          <ul>
+            <li><a href="/physics.html">Physics</a></li>
+            <li><a href="/chemistry.html">Chemistry</a></li>
+            <li><a href="/math.html">Mathematics</a></li>
+            <li><a href="/nepali.html">नेपाली</a></li>
+            <li><a href="/computer.html">Computer</a></li>
+          </ul>
+        </div>
+        <div class="m-footer-col">
+          <h4>Class 12</h4>
+          <ul>
+            <li><a href="/physics12.html">Physics</a></li>
+            <li><a href="/chemistry12.html">Chemistry</a></li>
+            <li><a href="/math12.html">Mathematics</a></li>
+            <li><a href="/nepali12.html">नेपाली</a></li>
+            <li><a href="/computer12.html">Computer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div style="max-width:1280px;margin:0 auto;padding:0 24px 20px;display:flex;gap:12px;">
+        <a href="https://www.instagram.com/gss_notes07/?hl=en" class="m-social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="m-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="m-social-link" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+      <div style="max-width:1280px;margin:0 auto;padding:18px 24px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:.8rem;color:rgba(255,255,255,.4);">
+        <span>© 2025–2026 GSS Notes. All rights reserved.</span>
+        <a href="/privacy.html">Privacy Policy</a>
+      </div>
+    </footer>
+    <script src="modern-manager.js" defer></script>
+  </body>
+</html>
